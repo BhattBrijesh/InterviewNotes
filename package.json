@@ -1,0 +1,29 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "01": "tsx watch src/01-process-object.ts",
+    "02": "tsx watch src/02-crypto.ts",
+    "03": "tsx watch src/03-os-module.ts",
+    "04": "tsx watch src/04-path-module.ts",
+    "05": "tsx watch src/05-timer-module.ts",
+    "06": "tsx watch src/06-callback-module.ts",
+    "07": "tsx watch src/07-fs-module.ts",
+    "08": "tsx watch src/08-streams-module.ts",
+    "09":"tsx watch src/09-event-module.ts",
+    "10":"tsx watch src/10-event-emitter.ts",
+    "11":"tsx watch src/11-event-emitter-2.ts",
+    "12":"tsx watch src/12-http-module.ts"
+    
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}

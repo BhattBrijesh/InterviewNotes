@@ -1,0 +1,14 @@
+import os from 'os';
+console.log(os);
+console.log("Platform:", os.platform());
+console.log("OS Type:", os.type());
+console.log("Architecture:", os.arch());
+console.log("Hostname:", os.hostname());
+console.log("CPU Count:", os.cpus().length);
+console.log("Free Memory:", os.freemem());
+console.log("Total Memory:", os.totalmem());
+console.log("Home Directory:", os.homedir());
+console.log("Temp Directory:", os.tmpdir());
+console.log("Uptime:", os.uptime());
+console.log("Network Interfaces:", os.networkInterfaces());
+console.log("userInfo:", os.userInfo());
